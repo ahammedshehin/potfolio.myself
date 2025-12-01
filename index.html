@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahammed Shehin | Aspiring ML Engineer</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS library (only once) -->
+  <script
+    type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+  </script>
+
+  <!-- Your main JS (deferred so DOM is available) -->
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Ahammed Shehin</div>
+
+      <!-- Desktop menu -->
+      <ul class="nav-links">
+        <li><a href="#home" data-navlink>Home</a></li>
+        <li><a href="#about" data-navlink>About</a></li>
+        <li><a href="#projects" data-navlink>Projects</a></li>
+        <li><a href="#contact" data-navlink>Contact</a></li>
+      </ul>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger"
+        aria-controls="mobile-nav"
+        aria-expanded="false"
+        aria-label="Open navigation menu">
+        <span class="hamburger-bar" aria-hidden="true"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile drawer (slide-in) -->
+    <div id="mobile-nav" class="mobile-nav" aria-hidden="true" role="dialog" aria-label="Main menu">
+      <div class="drawer-header">
+        <div class="logo">Ahammed Shehin</div>
+        <button class="drawer-close" id="drawer-close" aria-label="Close menu">✕</button>
+      </div>
+
+      <ul>
+        <li><a href="#home" data-navlink>Home</a></li>
+        <li><a href="#about" data-navlink>About</a></li>
+        <li><a href="#projects" data-navlink>Projects</a></li>
+        <li><a href="#contact" data-navlink>Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- overlay for drawer -->
+    <div id="drawer-overlay" class="drawer-overlay" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>I'm Ahammed Shehin</h1>
+        <h2>A data-driven engineer passionate about building intelligent solutions with machine learning.</h2>
+        <p>I enjoy transforming raw data into meaningful insights. My goal is to grow into a developer who creates reliable, intelligent systems that solve real-world problems.</p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/ahammed-shehin-578b53315/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/ahammedshehin" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://x.com/shehin_ahammed" target="_blank" rel="noopener noreferrer">Twitter</a>
+          <a href="https://www.instagram.com/shehin_ahamd/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <img src="images/profile.me.jpeg" alt="Ahammed Shehin" class="profile-pic">
+        <div class="about-text">
+          <p>I am a Machine Learning Engineer focused on building a strong foundation in Python, data analysis, and predictive modeling. I enjoy the full project lifecycle, from cleaning and preprocessing raw data with Pandas to experimenting with ML algorithms to uncover insights.</p>
+          <p>My goal is to apply these skills to solve real-world problems and grow into a developer who creates reliable, high-impact intelligent systems.</p>
+          <p>Currently, I am a student at <strong>Brototype</strong>, where I am honing my practical development and problem-solving skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="container">
+      <h2>My Journey</h2>
+      <div class="journey-grid">
+        <div class="journey-item">
+          <h3>Student - Aspiring ML Engineer</h3>
+          <p class="journey-location">Brototype</p>
+          <p class="journey-date">2025 - Present</p>
+          <p>An intensive training program focused on full-stack development and practical, real-world problem-solving to build a strong foundation in software engineering.</p>
+        </div>
+        <div class="journey-item">
+          <h3>Higher Secondary Education</h3>
+          <p class="journey-location">GHSS Karuvanpoyil</p>
+          <p class="journey-date">Graduated 2025</p>
+          <p>Focused on Science and Mathematics, which built my foundational analytical and problem-solving skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container">
+      <h2>My Technical Toolkit</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <ul><li>Python</li><li>SQL (Learning)</li></ul>
+        </div>
+        <div class="skill-category">
+          <h3>Data Science & ML</h3>
+          <ul><li>Machine Learning Algorithms</li><li>Statistics & Probability</li><li>Data Preprocessing</li></ul>
+        </div>
+        <div class="skill-category">
+          <h3>Data Libraries</h3>
+          <ul><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li></ul>
+        </div>
+        <div class="skill-category">
+          <h3>Tools & Core Concepts</h3>
+          <ul><li>Git & GitHub</li><li>Jupyter Notebook</li><li>Linear Algebra</li><li>VS Code</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container">
+      <h2>Featured Projects</h2>
+      <p class="section-subtitle">Here are a few projects I've built to practice my ML and data analysis skills.</p>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Predictive Model for House Prices</h3>
+          <p>Built a model to predict housing prices using data cleaning, feature engineering, and ML algorithms.</p>
+          <div class="project-tools"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Matplotlib</span></div>
+          <div class="project-links"><a href="#" class="btn btn-secondary">View Code</a></div>
+        </div>
+
+        <div class="project-card">
+          <h3>Exploratory Data Analysis</h3>
+          <p>Performed EDA on sales data and created visualizations to uncover trends and patterns.</p>
+          <div class="project-tools"><span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div>
+          <div class="project-links"><a href="#" class="btn btn-secondary">View Report</a></div>
+        </div>
+      </div>
+
+      <h3 class="other-projects-title">Other Projects</h3>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and built this responsive portfolio website using HTML, CSS, and JavaScript.</p>
+          <div class="project-tools"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <div class="project-links"><a href="https://github.com/ahammedshehin/my-portfolio" target="_blank" class="btn btn-secondary" rel="noopener noreferrer">View Code</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container">
+      <h2>Get In Touch</h2>
+      <p class="section-subtitle">I am actively seeking opportunities in ML and data science. I'd love to hear from you!</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <input type="text" id="name" name="name" placeholder="Your Name" required autocomplete="name" aria-describedby="name-error">
+          <span class="error-msg" id="name-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <input type="email" id="email" name="email" placeholder="Your Email" required autocomplete="email" aria-describedby="email-error">
+          <span class="error-msg" id="email-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <textarea id="message" name="message" rows="5" placeholder="Your Message" required aria-describedby="message-error"></textarea>
+          <span class="error-msg" id="message-error" role="alert"></span>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <div id="success-message" class="success-msg" aria-live="polite"></div>
+        </div>
+      </form>
+
+      <div class="social-links contact-socials">
+        <a href="https://www.linkedin.com/in/ahammed-shehin-578b53315/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/ahammedshehin" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://x.com/shehin_ahammed" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ahammed Shehin. Built with HTML, CSS, and JS.</p>
+  </footer>
+
+</body>
+</html>
